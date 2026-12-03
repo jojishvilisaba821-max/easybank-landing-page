@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+  max-width: 1440px;
+  margin-inline: auto;
+  font-family: "Public Sans", sans-serif;
+}
+
+header {
+  background-color: #ffffff;
+  display: flex;
+  padding: 33px 164px;
+  justify-content: space-between;
+  align-items: center;
+}
+header div {
+  display: flex;
+  gap: 31px;
+}
+
+.sec-1 {
+  background-color: #fafafa;
+  display: flex;
+  align-items: center;
+  /* background-color: yellow; */
+  justify-content: space-between;
+  padding-left: 165px;
+}
+.div-01 {
+  max-width: 500px;
+}
+.div-01 h1 {
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 64px;
+  max-width: 400;
+  margin-bottom: 24px;
+}
+div p {
+  color: #9597a5;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.281px;
+  margin-bottom: 36px;
+}
+.div-01 button {
+  width: 163px;
+  height: 44px;
+  border-radius: 22px;
+  background: linear-gradient(0deg, #30c88f 0%, #30c88f 100%);
+}
+
+.div-02 img {
+  /* background-color: red; */
+}
+
+.sec-2 {
+  background-color: #fafafa;
+}
