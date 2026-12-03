@@ -70,3 +70,23 @@ div p {
 .sec-2 {
   background-color: #fafafa;
 }
+.div-03 h2 {
+  color: #2d314d;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 64px;
+  letter-spacing: -0.714px;
+  gap: 16px;
+}
+
+.div-03 p {
+  color: #9597a5;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.281px;
+}
+.div-04 {
+  width: 255px;
+  display: flex;
+}
