@@ -117,3 +117,23 @@ div p {
   background-color: #fafafa;
   padding: 33px;
 }
+
+.div-06 {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  width: 100%;
+}
+
+.div-06 > div {
+  max-width: 306px;
+}
+
+.div-06 > div > img {
+  width: 100%;
+}
+
+.sec-6 h2 {
+  margin-block: 60px;
+  padding-left: 250px;
+}
