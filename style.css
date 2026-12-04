@@ -87,6 +87,9 @@ div p {
   letter-spacing: -0.281px;
   max-width: 635px;
 }
+.sec-3 {
+  background-color: #f4f5f7;
+}
 .div-04 {
   width: 100%;
   display: flex;
@@ -99,4 +102,18 @@ div p {
 
 .div-04 p {
   max-width: 255px;
+}
+.sec-4 {
+  background-color: #f4f5f7;
+  margin-top: 104px;
+  color: #2d314d;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 150%;
+}
+.sec-5 {
+  display: flex;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 33px;
 }
