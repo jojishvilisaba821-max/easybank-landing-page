@@ -82,11 +82,21 @@ div p {
 .div-03 p {
   color: #9597a5;
   font-size: 18px;
-  font-weight: 400;
+  font-weight: 400px;
   line-height: 28px;
   letter-spacing: -0.281px;
+  max-width: 635px;
 }
 .div-04 {
-  width: 255px;
+  width: 100%;
   display: flex;
+  /* background-color: red; */
+  margin-bottom: 160px;
+  gap: 172px;
+}
+.div-04 h3 {
+}
+
+.div-04 p {
+  max-width: 255px;
 }
